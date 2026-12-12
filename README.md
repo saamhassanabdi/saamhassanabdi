@@ -1,191 +1,67 @@
  
-<!-- ================= PROFILE HEADER ================= -->
+<!-- ===================== HEADER ===================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:312E81,100:06B6D4&text=AAMINA%20HASSAN&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Designer%20%7C%20Creative%20Thinker&descAlignY=58&descSize=16" width="100%" />
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Aamina+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;UI%2FUX+Designer+%F0%9F%8E%A8;Graphic+Designer+%E2%9C%A8;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,45:312E81,100:06B6D4&text=AAMINA%20HASSAN&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPER%20%7C%20DESIGNER%20%7C%20CREATIVE%20MIND&descAlignY=60&descSize=15" width="100%" />
 
 <br/>
 
-<a href="https://github.com/saamhassanabdi">
-<img src="https://komarev.com/ghpvc/?username=saamhassanabdi&label=PROFILE+VIEWS&color=06B6D4&style=for-the-badge" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Aamina+Hassan+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;UI%2FUX+Designer+%F0%9F%8E%A8;Graphic+Designer+%E2%9C%A8;Turning+Ideas+Into+Digital+Reality+%F0%9F%9A%80" />
 
+<br/><br/>
+
+<a href="https://github.com/saamhassanabdi">
+<img src="https://komarev.com/ghpvc/?username=saamhassanabdi&style=for-the-badge&color=06B6D4&label=PROFILE+VIEWS" alt="Profile Views"/>
+</a>
 <a href="https://github.com/saamhassanabdi?tab=followers">
-<img src="https://img.shields.io/github/followers/saamhassanabdi?label=FOLLOWERS&style=for-the-badge&color=6366F1" />
+<img src="https://img.shields.io/github/followers/saamhassanabdi?style=for-the-badge&color=6366F1&label=FOLLOWERS" alt="Followers"/>
 </a>
 
 </div>
 
 ---
 
- 
+<!-- ===================== ABOUT ME ===================== -->
 
-
-\<div align="center">
-
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=CREATIVE+MIND+%F0%9F%92%A1;FRONTEND+DEVELOPER+%F0%9F%92%BB;UI%2FUX+DESIGNER+%F0%9F%8E%A8;GRAPHIC+DESIGNER+%E2%9C%A8;BUILDING+THE+FUTURE+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=25\&duration=2500\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=CREATIVE+MIND+%F0%9F%92%A1;FRONTEND+DEVELOPER+%F0%9F%92%BB;UI%2FUX+DESIGNER+%F0%9F%8E%A8;GRAPHIC+DESIGNER+%E2%9C%A8;BUILDING+THE+FUTURE+%F0%9F%9A%80)" />
-
-\</div>
-
-\<table>
-\<tr>
-\<td width="55%" valign="middle">
-
-### 👩‍💻 WHO AM I?
-
-**AAMINA HASSAN**
-
-📍 Mogadishu, Somalia 🇸🇴
-
-🎓 IT Student @ Jamhuuriya University
-
-🚀 Passionate about Technology & Creativity
-
-🌱 Always Learning • Always Building
-
-\</td>
-\<td width="45%" align="center">
-
-\<img src="[https://github.com/saamhassanabdi.png](https://github.com/saamhassanabdi.png)" width="180" style="border-radius:50%;" />
-
-**CREATIVE DEVELOPER**
-
-\</td>
-\</tr>
-\</table>
-
----
-
-\<div align="center">
-
-### ⚡ WHAT I BRING TO THE TABLE
-
-\<table> \<tr> \<td align="center" width="33%">
-
-\<img src="[https://skillicons.dev/icons?i=react](https://skillicons.dev/icons?i=react)" width="50"/>
-
-**DEVELOPMENT**
-
-\<sub>Building modern web experiences\</sub>
-
-\</td> \<td align="center" width="33%">
-
-\<img src="[https://skillicons.dev/icons?i=figma](https://skillicons.dev/icons?i=figma)" width="50"/>
-
-**UI / UX DESIGN**
-
-\<sub>Designing intuitive interfaces\</sub>
-
-\</td> \<td align="center" width="33%">
-
-\<img src="[https://skillicons.dev/icons?i=ai,ps](https://skillicons.dev/icons?i=ai,ps)" width="90"/>
-
-**GRAPHIC DESIGN**
-
-\<sub>Creating visual identities\</sub>
-
-\</td>
-\</tr>
-\</table>
-
----
-
-### 🧠 CURRENTLY LEVELING UP
-
-\<img src="[https://skillicons.dev/icons?i=react,tailwind,js,nodejs,mongodb,figma](https://skillicons.dev/icons?i=react,tailwind,js,nodejs,mongodb,figma)" />
-
-\<br/>
-
-`React.js`   `Tailwind CSS`   `JavaScript`   `Node.js`   `MongoDB`   `Figma`
-
----
-
-### 🎯 MY DEVELOPER MINDSET
-
-\<img src="[https://img.shields.io/badge/CREATIVITY-ON-8B5CF6?style=for-the-badge](https://img.shields.io/badge/CREATIVITY-ON-8B5CF6?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/LEARNING-ALWAYS-06B6D4?style=for-the-badge](https://img.shields.io/badge/LEARNING-ALWAYS-06B6D4?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/INNOVATION-LOADING-EC4899?style=for-the-badge](https://img.shields.io/badge/INNOVATION-LOADING-EC4899?style=for-the-badge)"/>
-
-\<br/>\<br/>
-
-**Turning creative ideas into meaningful digital experiences.**
-
-\</div>
-
-## 🛠️ Technology & Tools
-
-### 💻 Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
-</p>
-
-### ⚙️ Backend & Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
-</p>
-
-### 🎨 Design & Creative Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=figma,ps,ai" />
-</p>
-
-### 🔧 Development Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
-
----
-
-## 🚀 Featured Projects
+<h2 align="center">✦ ABOUT ME ✦</h2>
 
 <table>
 <tr>
-<td width="50%">
+<td width="60%" valign="middle">
 
-### 💊 SAMAAL
+<h3>👋 Hello, I'm Aamina!</h3>
 
-Multi-Pharmacy Management System.
+<strong>IT Student | Frontend Developer | UI/UX Designer</strong>
 
-**Technologies:** React, Node.js, Express, MongoDB.
+<br/><br/>
 
-</td>
-<td width="50%">
+📍 Mogadishu, Somalia 🇸🇴
 
-### ☕ NUURO COFFEE
+🎓 Jamhuuriya University
 
-Modern coffee shop website with a beautiful interface.
+💻 Building modern web experiences
 
-**Technologies:** React, Tailwind CSS.
+🎨 Combining creativity with technology
 
-</td>
-</tr>
+🚀 Turning ideas into real-world projects
 
-<tr>
-<td width="50%">
+🌱 Growing every day as a developer
 
-### 🌍 SomaVista
+<br/>
 
-Discover the Beauty of Somalia.
-
-**Technologies:** HTML, CSS, JavaScript.
+<a href="https://github.com/saamhassanabdi">
+<img src="https://img.shields.io/badge/Explore%20My%20GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+</a>
 
 </td>
-<td width="50%">
+<td width="40%" align="center">
 
-### 📚 Bookstore
+<img src="https://github.com/saamhassanabdi.png" width="210" alt="Aamina's GitHub Avatar"/>
 
-A modern and responsive bookstore frontend.
+<br/><br/>
 
-**Technologies:** React, Tailwind CSS.
+<strong>CREATIVE MIND. DEVELOPER'S HEART.</strong>
 
 </td>
 </tr>
@@ -193,60 +69,194 @@ A modern and responsive bookstore frontend.
 
 ---
 
-## 📊 GitHub Analytics
+<!-- ===================== WHAT I DO ===================== -->
 
-<div align="center">
+<h2 align="center">⚡ WHAT I DO</h2>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saamhassanabdi&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saamhassanabdi&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" />
-
+<table>
+<tr>
+<td align="center" width="33%">
 <br/>
+<img src="https://skillicons.dev/icons?i=react" width="55" alt="React"/>
+<h3>DEVELOPMENT</h3>
+<sub>Building responsive and interactive web applications.</sub>
+<br/><br/>
+</td>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=saamhassanabdi&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" />
+<td align="center" width="33%">
+<br/>
+<img src="https://skillicons.dev/icons?i=figma" width="55" alt="Figma"/>
+<h3>UI / UX DESIGN</h3>
+<sub>Designing beautiful and user-friendly interfaces.</sub>
+<br/><br/>
+</td>
 
+<td align="center" width="33%">
+<br/>
+<img src="https://skillicons.dev/icons?i=ai,ps" width="100" alt="Illustrator and Photoshop"/>
+<h3>GRAPHIC DESIGN</h3>
+<sub>Creating visual concepts and creative designs.</sub>
+<br/><br/>
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================== TECH STACK ===================== -->
+
+<h2 align="center">🛠️ TECH STACK & TOOLS</h2>
+
+<h3 align="center">💻 Frontend Development</h3>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" alt="Frontend Skills"/>
+</div>
+
+<h3 align="center">⚙️ Backend & Database</h3>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend Skills"/>
+</div>
+
+<h3 align="center">🎨 Design & Creative Tools</h3>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=figma,ps,ai" alt="Design Tools"/>
+</div>
+
+<h3 align="center">🔧 Development Tools</h3>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Development Tools"/>
 </div>
 
 ---
 
-## 📈 Contribution Activity
+<!-- ===================== CURRENT FOCUS ===================== -->
+
+<h2 align="center">🧠 CURRENTLY EXPLORING</h2>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saamhassanabdi&bg_color=0D1117&color=38BDF8&line=818CF8&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=550&lines=Learning+by+Building;Designing+with+Purpose;Improving+Every+Single+Day" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+<!-- ===================== PROJECTS ===================== -->
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>💊 SAMAAL</h3>
+
+<img src="https://img.shields.io/badge/Multi--Pharmacy-Management-06B6D4?style=flat-square"/>
+
+A multi-pharmacy management system designed to manage pharmacies, branches, medicines, inventory and sales.
+
+<strong>Tech:</strong> React · Node.js · Express · MongoDB
+
+</td>
+<td width="50%" valign="top">
+
+<h3>☕ NUURO COFFEE</h3>
+
+<img src="https://img.shields.io/badge/Coffee-Shop-8B5CF6?style=flat-square"/>
+
+A modern coffee shop website with an elegant visual identity and responsive interface.
+
+<strong>Tech:</strong> React · Tailwind CSS
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🌍 SomaVista</h3>
+
+<img src="https://img.shields.io/badge/Tourism-Website-06B6D4?style=flat-square"/>
+
+A tourism website showcasing the beauty, destinations and experiences of Somalia.
+
+<strong>Tech:</strong> HTML · CSS · JavaScript
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📚 Bookstore</h3>
+
+<img src="https://img.shields.io/badge/Frontend-Web-8B5CF6?style=flat-square"/>
+
+A modern bookstore frontend focused on responsive layouts and clean user experience.
+
+<strong>Tech:</strong> React · Tailwind CSS
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================== GITHUB STATS ===================== -->
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/saamhassanabdi/saamhassanabdi/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saamhassanabdi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A78BFA&text_color=CBD5E1&rank_icon=github" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saamhassanabdi&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=saamhassanabdi&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## 🌐 Let's Connect
+<!-- ===================== CONTRIBUTIONS ===================== -->
+
+<h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=saamhassanabdi&bg_color=0D1117&color=38BDF8&line=818CF8&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+
+</div>
+
+---
+
+<!-- ===================== CONNECT ===================== -->
+
+<h2 align="center">🌐 LET'S CONNECT</h2>
 
 <div align="center">
 
 <a href="https://github.com/saamhassanabdi">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-</div>
+<br/><br/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Thanks+for+visiting+my+profile!;Let's+create+something+amazing!" />
 
-<div align="center">
+<br/><br/>
 
-### ✨ Thanks for visiting my profile!
+<strong>💡 DREAM BIG. DESIGN BEAUTIFULLY. BUILD SMART.</strong>
 
-**"Great things are built one line of code at a time."**
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:0F172A&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:0F172A&height=130&section=footer" width="100%" />
 
 </div>
