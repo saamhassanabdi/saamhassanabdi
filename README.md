@@ -23,38 +23,37 @@
 
 ---
 
-## 👩‍💻 About Me
+ 
+## ✦ About Me
 
-```yaml
-name: Aamina Hassan
-location: Somalia 🇸🇴
-education: IT Student
-university: Jamhuuriya University
+<img align="right" width="250" src="https://github.com/saamhassanabdi.png" />
 
-roles:
-  - Frontend Developer
-  - UI/UX Designer
-  - Graphic Designer
+Hey there! I'm **Aamina Hassan** — an IT student, frontend developer, and creative designer from **Somalia 🇸🇴**.
 
-currently_learning:
-  - React.js
-  - Tailwind CSS
-  - Full-Stack Development
+I love bringing ideas to life through clean code, thoughtful design, and meaningful digital experiences.
 
-interests:
-  - Web Development
-  - Creative Design
-  - Technology
-  - Building Real-World Projects
+Currently studying at **Jamhuuriya University**, I'm focused on growing my skills in modern web technologies and building applications that combine functionality with beautiful user experiences.
 
-motto: "Dream. Design. Develop. Deliver."
-```
+### What I Do
 
-I'm a passionate IT student who loves combining technology and creativity to build meaningful digital experiences.
+- 💻 **Frontend Development** — Building responsive and interactive web experiences.
+- 🎨 **UI/UX Design** — Creating intuitive interfaces with attention to detail.
+- ✨ **Graphic Design** — Turning creative ideas into compelling visual designs.
 
-I enjoy transforming ideas into beautiful interfaces, developing modern web applications, and continuously learning new technologies.
+### Currently Exploring
 
----
+- React.js & Modern Frontend Development
+- Tailwind CSS & Responsive Design
+- Full-Stack Application Development
+- Creative UI/UX Experiences
+
+### My Philosophy
+
+> I believe great digital experiences happen when creativity meets technology. I'm here to keep learning, experimenting, and turning ideas into reality.
+
+**One step at a time. One project at a time. Always growing.** 🚀
+
+
 
 ## 🛠️ Technology & Tools
 
