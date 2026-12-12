@@ -24,36 +24,98 @@
 ---
 
  
-## ✦ About Me
-
-<img align="right" width="250" src="https://github.com/saamhassanabdi.png" />
-
-Hey there! I'm **Aamina Hassan** — an IT student, frontend developer, and creative designer from **Somalia 🇸🇴**.
-
-I love bringing ideas to life through clean code, thoughtful design, and meaningful digital experiences.
-
-Currently studying at **Jamhuuriya University**, I'm focused on growing my skills in modern web technologies and building applications that combine functionality with beautiful user experiences.
-
-### What I Do
-
-- 💻 **Frontend Development** — Building responsive and interactive web experiences.
-- 🎨 **UI/UX Design** — Creating intuitive interfaces with attention to detail.
-- ✨ **Graphic Design** — Turning creative ideas into compelling visual designs.
-
-### Currently Exploring
-
-- React.js & Modern Frontend Development
-- Tailwind CSS & Responsive Design
-- Full-Stack Application Development
-- Creative UI/UX Experiences
-
-### My Philosophy
-
-> I believe great digital experiences happen when creativity meets technology. I'm here to keep learning, experimenting, and turning ideas into reality.
-
-**One step at a time. One project at a time. Always growing.** 🚀
 
 
+\<div align="center">
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=CREATIVE+MIND+%F0%9F%92%A1;FRONTEND+DEVELOPER+%F0%9F%92%BB;UI%2FUX+DESIGNER+%F0%9F%8E%A8;GRAPHIC+DESIGNER+%E2%9C%A8;BUILDING+THE+FUTURE+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=25\&duration=2500\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=CREATIVE+MIND+%F0%9F%92%A1;FRONTEND+DEVELOPER+%F0%9F%92%BB;UI%2FUX+DESIGNER+%F0%9F%8E%A8;GRAPHIC+DESIGNER+%E2%9C%A8;BUILDING+THE+FUTURE+%F0%9F%9A%80)" />
+
+\</div>
+
+\<table>
+\<tr>
+\<td width="55%" valign="middle">
+
+### 👩‍💻 WHO AM I?
+
+**AAMINA HASSAN**
+
+📍 Mogadishu, Somalia 🇸🇴
+
+🎓 IT Student @ Jamhuuriya University
+
+🚀 Passionate about Technology & Creativity
+
+🌱 Always Learning • Always Building
+
+\</td>
+\<td width="45%" align="center">
+
+\<img src="[https://github.com/saamhassanabdi.png](https://github.com/saamhassanabdi.png)" width="180" style="border-radius:50%;" />
+
+**CREATIVE DEVELOPER**
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<div align="center">
+
+### ⚡ WHAT I BRING TO THE TABLE
+
+\<table> \<tr> \<td align="center" width="33%">
+
+\<img src="[https://skillicons.dev/icons?i=react](https://skillicons.dev/icons?i=react)" width="50"/>
+
+**DEVELOPMENT**
+
+\<sub>Building modern web experiences\</sub>
+
+\</td> \<td align="center" width="33%">
+
+\<img src="[https://skillicons.dev/icons?i=figma](https://skillicons.dev/icons?i=figma)" width="50"/>
+
+**UI / UX DESIGN**
+
+\<sub>Designing intuitive interfaces\</sub>
+
+\</td> \<td align="center" width="33%">
+
+\<img src="[https://skillicons.dev/icons?i=ai,ps](https://skillicons.dev/icons?i=ai,ps)" width="90"/>
+
+**GRAPHIC DESIGN**
+
+\<sub>Creating visual identities\</sub>
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+### 🧠 CURRENTLY LEVELING UP
+
+\<img src="[https://skillicons.dev/icons?i=react,tailwind,js,nodejs,mongodb,figma](https://skillicons.dev/icons?i=react,tailwind,js,nodejs,mongodb,figma)" />
+
+\<br/>
+
+`React.js`   `Tailwind CSS`   `JavaScript`   `Node.js`   `MongoDB`   `Figma`
+
+---
+
+### 🎯 MY DEVELOPER MINDSET
+
+\<img src="[https://img.shields.io/badge/CREATIVITY-ON-8B5CF6?style=for-the-badge](https://img.shields.io/badge/CREATIVITY-ON-8B5CF6?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/LEARNING-ALWAYS-06B6D4?style=for-the-badge](https://img.shields.io/badge/LEARNING-ALWAYS-06B6D4?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/INNOVATION-LOADING-EC4899?style=for-the-badge](https://img.shields.io/badge/INNOVATION-LOADING-EC4899?style=for-the-badge)"/>
+
+\<br/>\<br/>
+
+**Turning creative ideas into meaningful digital experiences.**
+
+\</div>
 
 ## 🛠️ Technology & Tools
 
